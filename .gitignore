@@ -1,0 +1,59 @@
+.idea
+.env
+var
+
+
+# netbeans project files
+nbproject
+
+# zend studio for eclipse project files
+.buildpath
+.project
+.settings
+
+# windows thumbnail cache
+Thumbs.db
+
+# composer vendor dir
+vendor
+
+# composer itself is not needed
+composer.phar
+
+# Mac DS_Store Files
+.DS_Store
+
+tests/_output/*
+tests/_support/_generated
+
+auth.json
+
+# local configure
+config/db.local.php
+config/params.local.php
+config/db.tests.local.php
+
+public/gitlab-webhooks/.hooks
+public/gitlab-webhooks/gitlab-webhook-push.php
+
+runtime
+
+#Страницы договоров
+#public/docs
+#public/images/banners/*
+
+
+.phpcs-cache
+
+
+.phpunit.result.cache
+phpunit.xml
+
+public/nom_upload_logs
+public/nom_upload_logs/*
+
+clover.xml
+coveralls-upload.json
+
+
+grpc-error.log

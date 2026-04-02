@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" host="github.com" id="24bf50b2-f2fb-4ed2-a7a3-877fc75745f9" port="22" nameFormat="DESCRIPTIVE" username="git" useOpenSSHConfig="true" />
+    </configs>
+  </component>
+</project>
